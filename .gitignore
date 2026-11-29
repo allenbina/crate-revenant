@@ -19,7 +19,6 @@ private/
 *.pfx
 
 # Private setup notes and user data
-/handoff.md
 /data/
 *.sqlite*
 *.db
